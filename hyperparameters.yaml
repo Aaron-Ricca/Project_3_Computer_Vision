@@ -1,0 +1,36 @@
+# Training Hyperparameters
+# Update these values to control training behavior
+
+training:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: "adam"  # adam, sgd
+  device: "auto"  # cuda, cpu, auto
+
+data:
+  dataset: "cifar10"
+  split: 1.0  # Use 100% of training data
+  normalize: true
+
+model:
+  cnn:
+    name: "Simple CNN"
+    conv_layers: 2
+    initial_channels: 32
+    hidden_dim: 256
+    dropout: 0.3
+
+  fcnn:
+    name: "Fully Connected"
+    hidden_layers: [1024, 512]
+    dropout: 0.3
+
+logging:
+  save_metrics: true
+  save_model: true
+  checkpoint_interval: null  # Save checkpoint every N epochs (null = don't checkpoint)
+
+output:
+  results_dir: "results"
+  timestamp_results: true  # Append timestamp to results (for version tracking)
