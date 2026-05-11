@@ -16,6 +16,10 @@ logs/*
 !logs/.gitkeep
 models/*
 !models/.gitkeep
+results/*
+!results/.gitkeep
 runs/*
 !runs/.gitkeep
 .DS_Store
+*.pth
+*.pt

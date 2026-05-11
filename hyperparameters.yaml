@@ -7,6 +7,7 @@ training:
   learning_rate: 0.001
   optimizer: "adam"  # adam, sgd
   device: "auto"  # cuda, cpu, auto
+  seed: 42
 
 data:
   dataset: "cifar10"
